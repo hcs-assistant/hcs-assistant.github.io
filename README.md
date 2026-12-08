@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.0.1-0696d7)
+![version](https://img.shields.io/badge/version-3.0.2-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -50,7 +50,7 @@ Also:
 | `index.html` | The whole app, including the DXF template with your blocks and dimension style |
 | `sw.js` | Offline cache: its `VERSION` must match `APP_VERSION` in `index.html` |
 | `manifest.webmanifest`, `icon.svg`, `icon-maskable.svg` | Home-screen app |
-| `laptop/HCS-Assistant.py` + `laptop/HCS-Assistant.html` | Optional laptop helper: serves the app on the local network and saves DXFs straight into a `Sketches` folder (`python HCS-Assistant.py`, opens http://dxf-sketch.localhost:8125; on Windows it runs without a terminal window and writes `DXF-Sketch.log` instead; `--console` keeps the window) |
+| `laptop/HCS-Assistant.py` + `laptop/HCS-Assistant.html` | Optional laptop helper: serves the app on the local network and saves DXFs straight into a `Sketches` folder (`python HCS-Assistant.py`, opens http://hcs-assistant.localhost:8125; on Windows it runs without a terminal window and writes `HCS-Assistant.log` instead; `--console` keeps the window) |
 | `VERSION`, `CHANGELOG.md` | Release number and history (important changes only) |
 
 ## Releasing a new version

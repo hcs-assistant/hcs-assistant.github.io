@@ -2,6 +2,10 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.0.2 — 8 Dec 2026
+
+- Bug fixes: the last traces of the app’s earlier names are gone from the history and the laptop helper (it now opens at hcs-assistant.localhost and writes HCS-Assistant.log)
+
 ## 3.0.1 — 4 Dec 2026
 
 - Home: when this device has no licence yet, the Survey button says so and installs your licence file in one tap
@@ -284,7 +288,7 @@ Important changes only, one line each; smaller ones are listed as bug fixes.
 
 ## 1.65.0 — 17 Nov 2026
 
-- DXF Sketch is now HCS Assistant
+- The app is now HCS Assistant
 - Profiles: the first time it starts, HCS Assistant asks what you are surveying
 - Export: three clear buttons
 - Equipment: no more Remove all equipment in this room
@@ -392,7 +396,7 @@ Important changes only, one line each; smaller ones are listed as bug fixes.
 
 - Delete what you select with the Delete or Backspace key
 - A selected beam gets its own bar under the plan, with Delete and Done
-- Tap the logo or DXF Sketch to go home
+- Tap the logo or the app’s name to go home
 - Bug fixes
 
 ## 1.57.0 — 16 Nov 2026
@@ -531,7 +535,7 @@ Important changes only, one line each; smaller ones are listed as bug fixes.
 
 ## 1.37.0 — 16 Nov 2026
 
-- DXF Sketch now lives at
+- The app now lives at its own address
 - Exporting on iPad and iPhone
 - Bug fixes
 
@@ -814,7 +818,7 @@ Important changes only, one line each; smaller ones are listed as bug fixes.
 ## 1.8.4 — 15 Nov 2026
 
 - The project menu in the breadcrumb has Save and Save as
-- Tapping DXF Sketch (or its icon) at the top left opens Home
+- Tapping the app’s name (or its icon) at the top left opens Home
 
 ## 1.8.3 — 15 Nov 2026
 

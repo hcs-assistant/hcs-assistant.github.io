@@ -2,6 +2,13 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.0 — 10 Dec 2026
+
+- Landscape on phones: the Laboratory Survey’s route moves to a side column with each stop’s name and progress, and the title bar, stop heading and footer tighten up so the questions keep the screen
+- Landscape on phones: the sketch’s tool column, scale and compass no longer overlap, Home’s banner is compact, and dialogs fit the height; notches on either side are respected
+- Survey: moving between stops slides the page the way you go
+- Touch and keyboard: no double-tap zoom delay or tap flash, a clear focus ring for the keyboard, the on-screen keyboard no longer covers what you type, and reduced motion is honoured everywhere
+
 ## 3.0.2 — 8 Dec 2026
 
 - Bug fixes: the last traces of the app’s earlier names are gone from the history and the laptop helper (it now opens at hcs-assistant.localhost and writes HCS-Assistant.log)

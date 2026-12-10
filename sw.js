@@ -1,5 +1,5 @@
 // HCS Assistant offline cache. VERSION must match APP_VERSION in index.html; bump both on every release.
-const VERSION = '3.0.2';
+const VERSION = '3.1.0';
 const CACHE = 'dxf-sketch-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest'];
 const EXTRA = ['./icon.svg', './icon-maskable.svg'];

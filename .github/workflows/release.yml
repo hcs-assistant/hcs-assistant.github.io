@@ -55,6 +55,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           V="${{ steps.v.outputs.version }}"
-          gh release create "v$V" "HCS-Assistant-$V.zip" "HCS-Assistant-laptop-$V.zip" \
-            --title "HCS Assistant $V" --notes-file notes.md --target "${{ github.sha }}" --latest
+          # GitHub sometimes answers 5xx for a moment: try up to 4 times, tidying any half-made release in between
+          for n in 1 2 3 4; do
+            if gh release create "v$V" "HCS-Assistant-$V.zip" "HCS-Assistant-laptop-$V.zip" \
+                --title "HCS Assistant $V" --notes-file notes.md --target "${{ github.sha }}" --latest; then exit 0; fi
+            echo "Attempt $n failed; trying again shortly"; sleep $((n*20))
+            gh release delete "v$V" --yes --cleanup-tag 2>/dev/null || true
+          done
+          exit 1
 

@@ -37,7 +37,7 @@ LOG_FILE = HERE / "HCS-Assistant.log"
 LOCAL_HOST = "hcs-assistant.localhost"          # *.localhost always points to this computer in Edge, Chrome and Firefox
 MAX_BODY = 20 * 1024 * 1024
 MAX_ZIP = 300 * 1024 * 1024                  # a .zip with the photos
-VERSION = "3.1.0"
+VERSION = "3.1.1"
 AUTHOR = "Dionysios Theofilopoulos <d.theofilopoulos@gmail.com>"
 
 # ── look ─────────────────────────────────────────────────────────────────────

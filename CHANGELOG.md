@@ -2,6 +2,10 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.1 — 11 Dec 2026
+
+- Cosmetic unity: text fields and menus are the same height, text size and corners everywhere; pills share one size; buttons share one height (a little larger for the main action); the survey’s All / To ask filter matches the other switches
+
 ## 3.1.0 — 10 Dec 2026
 
 - Landscape on phones: the Laboratory Survey’s route moves to a side column with each stop’s name and progress, and the title bar, stop heading and footer tighten up so the questions keep the screen

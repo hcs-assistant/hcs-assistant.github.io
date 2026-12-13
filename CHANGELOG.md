@@ -2,6 +2,11 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.2 — 13 Dec 2026
+
+- Bug fix: renaming a project on Home and tapping a tile straight away no longer throws an error
+- The laptop helper says HCS Assistant in its terminal banner
+
 ## 3.1.1 — 11 Dec 2026
 
 - Cosmetic unity: text fields and menus are the same height, text size and corners everywhere; pills share one size; buttons share one height (a little larger for the main action); the survey’s All / To ask filter matches the other switches

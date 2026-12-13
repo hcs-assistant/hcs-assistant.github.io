@@ -2,6 +2,19 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.3 — 14 Dec 2026
+
+- Typing: moving to the next field in the Laboratory Survey or the sketch keeps the focus and every keystroke
+- Esc in the survey closes an open menu or dialog first, not the whole survey
+- iPad: the survey’s number pad sits under the field, clear of the footer
+- Long project and department names shorten with … at the top of the survey
+- iPhone SE and mini: the top bar fits the screen
+- Updates no longer reload the app by themselves: About › Update now installs them (a new major version still takes over)
+- Storage full: the footer says the last changes were not saved
+- If the .zip export fails, the DXF and the project file are both saved
+- Greek: the Laboratory Survey, Settings and Home are translated, and answers export the same in either language
+- Bug fixes
+
 ## 3.1.2 — 13 Dec 2026
 
 - Bug fix: renaming a project on Home and tapping a tile straight away no longer throws an error

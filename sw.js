@@ -1,5 +1,5 @@
 // HCS Assistant offline cache. VERSION must match APP_VERSION in index.html; bump both on every release.
-const VERSION = '3.1.2';
+const VERSION = '3.1.3';
 const CACHE = 'dxf-sketch-' + VERSION;
 const CORE = ['./', './index.html', './manifest.webmanifest'];
 const EXTRA = ['./icon.svg', './icon-maskable.svg'];
@@ -9,9 +9,10 @@ const EXTRA = ['./icon.svg', './icon-maskable.svg'];
 const fresh = u => fetch(new Request(u + (u.includes('?') ? '&' : '?') + 'v=' + VERSION, {cache: 'reload'}))
   .then(r => { if (!r.ok) throw new Error(u + ' ' + r.status); return r; });
 
-// Devices still on the old 2.x / 3.x numbering are moved to this version without waiting for a tap:
-// the new copy takes over at once and the open app reloads into it (projects are saved on the device as you work).
-const OLD = k => /^dxf-sketch-[2-9]\./.test(k);
+// A new major version (say 3.x to 4.x) takes over at once and the open app reloads into it (projects are saved on the
+// device as you work). Smaller updates wait for the tap on About › Update now, so nothing reloads in the middle of a survey.
+const MAJOR = +VERSION.split('.')[0];
+const OLD = k => { const m = /^dxf-sketch-(\d+)\./.exec(k); return !!m && k !== CACHE && +m[1] < MAJOR; };
 const fromOld = () => caches.keys().then(keys => keys.some(OLD));
 
 self.addEventListener('install', e => {

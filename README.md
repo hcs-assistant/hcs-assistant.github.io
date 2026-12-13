@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.1.2-0696d7)
+![version](https://img.shields.io/badge/version-3.1.3-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -33,6 +33,7 @@ Also:
 - **Photo wizard** (experimental, in Settings): photogrammetry on the device. Photos of the room from one or two spots, corners, openings, outlets and analyzers tapped on them, and a bundle adjustment works out the room; analyzers are matched by size to the models on file. No internet, nothing leaves the device. A first draft to measure over with the laser.
 - **Laboratory Survey** (Clinical laboratory profile, the first step; a new project begins with it unless you pick Sketch): a walk-round, a page for each stop saying whom to ask, only what has to be asked, the rest prefilled — the Laboratory Assessment's questions answered on site for each department, with the 5S scores; exported as one .json per department for the Laboratory Assessment.
 - **Photos and notes** per room, kept on the device and carried in the project file and site survey.
+- **English or Ελληνικά** (Settings › General › Language): every screen, the Laboratory Survey included; what is saved and exported stays the same in either language.
 - Light and dark themes, undo and redo, several projects per device, screen stays on while you work.
 
 
@@ -58,7 +59,7 @@ Also:
 1. Change the version in `VERSION`, `index.html` (`APP_VERSION`), `sw.js` (`VERSION`) and `laptop/HCS-Assistant.py` (`VERSION`).
 2. Copy the same page to `laptop/HCS-Assistant.html`.
 3. Add a section for the new version at the top of `CHANGELOG.md`.
-4. Commit and push. GitHub Pages publishes the app within a minute (open apps show a dot on About; About › Check for updates installs it), and the Release workflow publishes a GitHub Release with the notes and two zips.
+4. Commit and push. GitHub Pages publishes the app within a minute (open apps show a dot on About and keep working on the version they have until About › Update now installs the new one; only a new major version, 4.0 say, takes over by itself), and the Release workflow publishes a GitHub Release with the notes and two zips.
 
 Author: Dionysios Theofilopoulos · d.theofilopoulos@gmail.com
 

@@ -2,6 +2,12 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.4 — 14 Dec 2026
+
+- “Copy a link to a copy” is now “Copy a snapshot link”, and Share says “Send a snapshot”
+- Home: swipe a project left to delete it, right to keep it
+- Earlier versions: swipe a version left, or tap its bin, to delete it from this device
+
 ## 3.1.3 — 14 Dec 2026
 
 - Typing: moving to the next field in the Laboratory Survey or the sketch keeps the focus and every keystroke

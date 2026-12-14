@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.1.3-0696d7)
+![version](https://img.shields.io/badge/version-3.1.4-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -34,7 +34,7 @@ Also:
 - **Laboratory Survey** (Clinical laboratory profile, the first step; a new project begins with it unless you pick Sketch): a walk-round, a page for each stop saying whom to ask, only what has to be asked, the rest prefilled — the Laboratory Assessment's questions answered on site for each department, with the 5S scores; exported as one .json per department for the Laboratory Assessment.
 - **Photos and notes** per room, kept on the device and carried in the project file and site survey.
 - **English or Ελληνικά** (Settings › General › Language): every screen, the Laboratory Survey included; what is saved and exported stays the same in either language.
-- Light and dark themes, undo and redo, several projects per device, screen stays on while you work.
+- Light and dark themes, undo and redo, several projects per device (swipe a project or an earlier version left to delete it), screen stays on while you work.
 
 
 ## Security and privacy

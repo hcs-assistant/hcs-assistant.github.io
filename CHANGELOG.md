@@ -2,6 +2,12 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.5 — 14 Dec 2026
+
+- Settings › Licence: clearer tier descriptions, and the note under Tiers fits your licence
+- Earlier versions: Clear the GitHub history… deletes every earlier version in your GitHub backups at once, keeping your projects backed up as they are now
+- Greek: the licence buttons and notes are translated
+
 ## 3.1.4 — 14 Dec 2026
 
 - “Copy a link to a copy” is now “Copy a snapshot link”, and Share says “Send a snapshot”

@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.1.4-0696d7)
+![version](https://img.shields.io/badge/version-3.1.5-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -29,7 +29,7 @@ Also:
 - **Units** in Settings: metric (whole millimetres, m²) by default, or feet and inches.
 - **Share** (header): send by email a link that always opens the latest version, either a person's own link or one for anyone; see who you shared with and who has it open now (green dot). Anyone you share with can edit too, with their own GitHub token: their changes go into a Gist on their own account and are combined room by room for everyone, and if two people change the same room you are asked which version to keep. Kept in secret GitHub Gists; needs a GitHub token with the gist scope in Settings.
 - **Floors**, **wall elevations**, **heights** (services, windows, false ceilings), **equipment needs** checked against the services placed, **room templates**, an existing **DXF as an underlay** to trace over, and a **site checklist** per room.
-- **Backups** to a private GitHub Gist as you work, and a storage meter in Settings.
+- **Backups** to a private GitHub Gist as you work, and a storage meter in Settings. Earlier versions lists the versions kept on the device and in the backups; GitHub's history can be cleared all at once (it cannot drop a single version).
 - **Photo wizard** (experimental, in Settings): photogrammetry on the device. Photos of the room from one or two spots, corners, openings, outlets and analyzers tapped on them, and a bundle adjustment works out the room; analyzers are matched by size to the models on file. No internet, nothing leaves the device. A first draft to measure over with the laser.
 - **Laboratory Survey** (Clinical laboratory profile, the first step; a new project begins with it unless you pick Sketch): a walk-round, a page for each stop saying whom to ask, only what has to be asked, the rest prefilled — the Laboratory Assessment's questions answered on site for each department, with the 5S scores; exported as one .json per department for the Laboratory Assessment.
 - **Photos and notes** per room, kept on the device and carried in the project file and site survey.

@@ -2,6 +2,12 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.1.6 — 17 Dec 2026
+
+- Tubes in use: FlexLab X is checked tube by tube, by REF, with Inpeco’s result (allowed, partially allowed, not allowed) and note, from the November 2026 list
+- A REF not on the FlexLab X list counts only when a listed tube of the same maker, family and size stands for it
+- Picking a FlexLab X tube fills its cap colour too; loading a FlexLab X file on its own says so
+
 ## 3.1.5 — 14 Dec 2026
 
 - Settings › Licence: clearer tier descriptions, and the note under Tiers fits your licence

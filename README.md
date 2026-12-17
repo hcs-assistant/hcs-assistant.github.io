@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.1.6-0696d7)
+![version](https://img.shields.io/badge/version-3.2.0-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -32,6 +32,7 @@ Also:
 - **Backups** to a private GitHub Gist as you work, and a storage meter in Settings. Earlier versions lists the versions kept on the device and in the backups; GitHub's history can be cleared all at once (it cannot drop a single version).
 - **Photo wizard** (experimental, in Settings): photogrammetry on the device. Photos of the room from one or two spots, corners, openings, outlets and analyzers tapped on them, and a bundle adjustment works out the room; analyzers are matched by size to the models on file. No internet, nothing leaves the device. A first draft to measure over with the laser.
 - **Laboratory Survey** (Clinical laboratory profile, the first step; a new project begins with it unless you pick Sketch): a walk-round, a page for each stop saying whom to ask, only what has to be asked, the rest prefilled — the Laboratory Assessment's questions answered on site for each department, with the 5S scores; exported as one .json per department for the Laboratory Assessment.
+- **Analyzers in the laboratory today** (survey stop 5, for every type of project except the installed base as it runs): each analyzer there now, picked from the common makers and models or typed in, with how many and whether the proposal replaces it; the count replaced shows at Finish, in the PDF and in the exported file.
 - **Photos and notes** per room, kept on the device and carried in the project file and site survey.
 - **English or Ελληνικά** (Settings › General › Language): every screen, the Laboratory Survey included; what is saved and exported stays the same in either language.
 - Light and dark themes, undo and redo, several projects per device (swipe a project or an earlier version left to delete it), screen stays on while you work.

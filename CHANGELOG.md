@@ -2,6 +2,11 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.2.0 — 17 Dec 2026
+
+- Laboratory Survey, stop 5: Analyzers in the laboratory today — maker, model, how many and whether the proposal replaces each, from 21 makers or typed in; the count replaced shows at Finish, in the PDF and in the exported file
+- Home: a blueprint header
+
 ## 3.1.6 — 17 Dec 2026
 
 - Tubes in use: FlexLab X is checked tube by tube, by REF, with Inpeco’s result (allowed, partially allowed, not allowed) and note, from the November 2026 list

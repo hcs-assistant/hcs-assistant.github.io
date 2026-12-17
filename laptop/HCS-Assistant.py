@@ -37,7 +37,7 @@ LOG_FILE = HERE / "HCS-Assistant.log"
 LOCAL_HOST = "hcs-assistant.localhost"          # *.localhost always points to this computer in Edge, Chrome and Firefox
 MAX_BODY = 20 * 1024 * 1024
 MAX_ZIP = 300 * 1024 * 1024                  # a .zip with the photos
-VERSION = "3.3.1"
+VERSION = "3.3.2"
 AUTHOR = "Dionysios Theofilopoulos <d.theofilopoulos@gmail.com>"
 
 # ── look ─────────────────────────────────────────────────────────────────────
@@ -322,7 +322,7 @@ class Handler(BaseHTTPRequestHandler):
 
 
 def main():
-    ap = argparse.ArgumentParser(prog=SCRIPT, description="HCS Assistant - site measurements to AutoCAD DXF.")
+    ap = argparse.ArgumentParser(prog=SCRIPT, description="HCS Assistant - laboratory site surveys and the Laboratory Survey.")
     ap.add_argument("--port", type=int, default=8125)
     ap.add_argument("--no-browser", action="store_true", help="do not open the browser on this computer")
     ap.add_argument("--firewall", action="store_true", help="Windows only, run as administrator: let the iPad reach this port")

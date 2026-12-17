@@ -1,7 +1,7 @@
 {
   "name": "HCS Assistant",
   "short_name": "HCS Assistant",
-  "description": "Site measurements to an AutoCAD DXF, step by step.",
+  "description": "Laboratory site surveys: rooms measured to an AutoCAD DXF, and the Laboratory Survey.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

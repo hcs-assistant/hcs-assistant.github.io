@@ -2,6 +2,13 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.3.2 — 17 Dec 2026
+
+- Tube lists: a file older than the built-in lists, or with no date, no longer replaces them; the app says so
+- The release zip includes the app icons
+- Signature cards: the Name and Role boxes are labelled for screen readers
+- Up-to-date descriptions for the installed app and the laptop helper; Greek for the tube list sources
+
 ## 3.3.1 — 17 Dec 2026
 
 - The tube key is part of the licence: a master licence opens the built-in tube lists with its master key, and the Professional licences it issues carry the key; no separate key file

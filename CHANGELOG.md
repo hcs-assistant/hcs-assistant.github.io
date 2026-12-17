@@ -2,6 +2,12 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.3.0 — 17 Dec 2026
+
+- Tube lists built into the app, encrypted: they open with the tube key, from a Professional licence or a tube key file in Settings › Licence; nothing to load
+- Professional licences issued from now on carry the tube key
+- Loaded lists still work and are used when they are as new or newer
+
 ## 3.2.0 — 17 Dec 2026
 
 - Laboratory Survey, stop 5: Analyzers in the laboratory today — maker, model, how many and whether the proposal replaces each, from 21 makers or typed in; the count replaced shows at Finish, in the PDF and in the exported file

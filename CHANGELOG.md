@@ -2,6 +2,11 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.3.1 — 17 Dec 2026
+
+- The tube key is part of the licence: a master licence opens the built-in tube lists with its master key, and the Professional licences it issues carry the key; no separate key file
+- Settings › Licence shows whether the licence includes the tube lists
+
 ## 3.3.0 — 17 Dec 2026
 
 - Tube lists built into the app, encrypted: they open with the tube key, from a Professional licence or a tube key file in Settings › Licence; nothing to load

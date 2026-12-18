@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.3.2-0696d7)
+![version](https://img.shields.io/badge/version-3.4.0-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -32,8 +32,10 @@ Also:
 - **Backups** to a private GitHub Gist as you work, and a storage meter in Settings. Earlier versions lists the versions kept on the device and in the backups; GitHub's history can be cleared all at once (it cannot drop a single version).
 - **Photo wizard** (experimental, in Settings): photogrammetry on the device. Photos of the room from one or two spots, corners, openings, outlets and analyzers tapped on them, and a bundle adjustment works out the room; analyzers are matched by size to the models on file. No internet, nothing leaves the device. A first draft to measure over with the laser.
 - **Laboratory Survey** (Clinical laboratory profile, the first step; a new project begins with it unless you pick Sketch): a walk-round, a page for each stop saying whom to ask, only what has to be asked, the rest prefilled — the Laboratory Assessment's questions answered on site for each department, with the 5S scores; exported as one .json per department for the Laboratory Assessment.
-- **Tube lists built in**, encrypted (AES-256-GCM), opened by the licence: a master licence opens them with its master key, and the Professional licences it issues carry the tube key, signed. Nothing decrypted is stored; newer lists can still be loaded on a device and are used when they are as new or newer.
+- **Tube lists built in**, encrypted (AES-256-GCM), opened by the licence: a master licence opens them with its master key, and the Professional licences it issues carry the tube key, signed. The Aptio / FlexLab list is the June 2024 list updated with the FlexLab ST/HT results of Inpeco's November 2026 list, and the FlexLab X list comes from that same November 2026 list. Nothing decrypted is stored; newer lists can still be loaded on a device and are used when they are as new or newer.
 - **Analyzers in the laboratory today** (survey stop 5, for every type of project except the installed base as it runs): each analyzer there now, picked from the common makers and models or typed in, with how many and whether the proposal replaces it; the count replaced shows at Finish, in the PDF and in the exported file.
+- **Storage modules (SRM) on the line** (survey stop 7, when the automation is renewed or already ours and samples are archived): how many SRMs and the tubes each holds, which the line's configuration does not record; exported as `srm_sizes`.
+- **The survey PDF in English or Ελληνικά**: the PDF follows the language of the screens, and Finish offers it in the other language too.
 - **Photos and notes** per room, kept on the device and carried in the project file and site survey.
 - **English or Ελληνικά** (Settings › General › Language): every screen, the Laboratory Survey included; what is saved and exported stays the same in either language.
 - Light and dark themes, undo and redo, several projects per device (swipe a project or an earlier version left to delete it), screen stays on while you work.
@@ -41,7 +43,7 @@ Also:
 
 ## Security and privacy
 
-- Runs entirely in the browser and works offline: projects, photos and Laboratory Survey answers are kept on the device. There is no server of ours, no account and no analytics.
+- Runs entirely in the browser and works offline: projects, photos and Laboratory Survey answers are kept on the device, in the browser's database (IndexedDB) rather than its small localStorage, so there is room for many laboratories with their photos. There is no server of ours, no account and no analytics.
 - Data leaves the device only when you export a file, or when you turn on GitHub backups or live links in Settings. Those copy the project to a secret Gist on your own GitHub account: unlisted, but not encrypted, and readable by anyone who has its link. Live links also send a short presence ping (who has the project open) through ntfy.sh.
 - The GitHub token stays on the device and needs only the gist permission.
 - The Laboratory Survey asks for no patient data: keep names, IDs and results out of the notes. Share exported files only through your organisation's approved channels.

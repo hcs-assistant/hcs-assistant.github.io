@@ -2,6 +2,10 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.4.0 — 18 Dec 2026
+
+- Projects are kept in the browser’s database (IndexedDB) instead of its small 5 MB store, moved over by themselves on the first start|Laboratory Survey: the SRM storage size asked at the Archive stop|Aptio / FlexLab check: the November 2026 FlexLab ST/HT results added to the built-in tube lists|The survey PDF in Greek, and a button on Finish for the other language|Live and project links now open in a tab that is already open|The Add menu no longer fails after changing step|Phone: the Finish export buttons wrap instead of running off the screen
+
 ## 3.3.2 — 17 Dec 2026
 
 - Tube lists: a file older than the built-in lists, or with no date, no longer replaces them; the app says so

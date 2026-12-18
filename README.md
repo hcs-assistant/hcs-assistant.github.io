@@ -1,6 +1,6 @@
 # HCS Assistant
 
-![version](https://img.shields.io/badge/version-3.4.0-0696d7)
+![version](https://img.shields.io/badge/version-3.5.0-0696d7)
 
 Measure rooms on site with a laser meter, type the readings in on a tablet, phone or computer step by step, and open the result in AutoCAD:
 a DXF (AutoCAD 2018 format, millimetres, 1:1) on your layers, with hatched walls, real dimensions in your
@@ -36,6 +36,7 @@ Also:
 - **Analyzers in the laboratory today** (survey stop 5, for every type of project except the installed base as it runs): each analyzer there now, picked from the common makers and models or typed in, with how many and whether the proposal replaces it; the count replaced shows at Finish, in the PDF and in the exported file.
 - **Storage modules (SRM) on the line** (survey stop 7, when the automation is renewed or already ours and samples are archived): how many SRMs and the tubes each holds, which the line's configuration does not record; exported as `srm_sizes`.
 - **The survey PDF in English or Ελληνικά**: the PDF follows the language of the screens, and Finish offers it in the other language too.
+- **A Laboratory Survey file opened back** (Home › Open a file, or Open a Laboratory Survey file… at the start of the survey): an exported survey picks up where it was left, on this or another device, signatures included while the answers are unchanged; a file prepared before the visit fills in what is already known, each such answer marked with where it came from until it is changed on site. The project and department are found by name, or made.
 - **Photos and notes** per room, kept on the device and carried in the project file and site survey.
 - **English or Ελληνικά** (Settings › General › Language): every screen, the Laboratory Survey included; what is saved and exported stays the same in either language.
 - Light and dark themes, undo and redo, several projects per device (swipe a project or an earlier version left to delete it), screen stays on while you work.

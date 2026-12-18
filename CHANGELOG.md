@@ -2,6 +2,10 @@
 
 Important changes only, one line each; smaller ones are listed as bug fixes.
 
+## 3.5.0 — 18 Dec 2026
+
+- A Laboratory Survey file opens back into the app: from Home › Open a file, or Open a Laboratory Survey file… at the start of the survey; the project and department are found by name, or made|An exported survey picks up where it was left, on this or another device, signatures included while the answers are unchanged|A survey prepared before the visit fills in what is already known, each such answer marked with where it came from until it is changed on site; the export says which were left as they came
+
 ## 3.4.0 — 18 Dec 2026
 
 - Projects are kept in the browser’s database (IndexedDB) instead of its small 5 MB store, moved over by themselves on the first start|Laboratory Survey: the SRM storage size asked at the Archive stop|Aptio / FlexLab check: the November 2026 FlexLab ST/HT results added to the built-in tube lists|The survey PDF in Greek, and a button on Finish for the other language|Live and project links now open in a tab that is already open|The Add menu no longer fails after changing step|Phone: the Finish export buttons wrap instead of running off the screen
